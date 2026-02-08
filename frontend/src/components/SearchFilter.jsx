@@ -69,11 +69,6 @@ export default function SearchFilter({ onFilterChange, categories }) {
           style={styles.priceInput}
         />
         
-        {/* Debug output */}
-        <div style={{ fontSize: '12px', color: '#666', marginTop: '10px' }}>
-          Debug: minPrice="{filters.minPrice}" maxPrice="{filters.maxPrice}"
-        </div>
-        
         <button
           onClick={clearFilters}
           style={styles.clearButton}
